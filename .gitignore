@@ -1,0 +1,13 @@
+# source file is downloaded by the pipeline (checksum-verified)
+data/raw/
+# DuckDB file is rebuilt on every run
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
