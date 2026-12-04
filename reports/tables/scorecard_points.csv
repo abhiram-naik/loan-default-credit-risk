@@ -1,0 +1,45 @@
+feature,label,value,woe,points
+checking_account,Checking account,1. No checking account,-0.8144,33
+checking_account,Checking account,2. Below 0 DM,-0.3993,43
+checking_account,Checking account,3. 0 to 200 DM,0.3843,61
+checking_account,Checking account,4. 200 DM+ or salary account,1.1707,80
+credit_history,Credit history,0. Delays in the past,-1.3404,25
+credit_history,Credit history,1. Critical account / credits elsewhere,-1.1244,29
+credit_history,Credit history,2. No credits or all repaid,-0.0852,51
+credit_history,Credit history,3. Existing credits repaid so far,-0.0898,51
+credit_history,Credit history,4. All credits at this bank repaid,0.7306,67
+duration_band,Loan duration,1. Up to 12 months,0.4664,64
+duration_band,Loan duration,2. 13 to 24 months,0.0165,53
+duration_band,Loan duration,3. 25 to 36 months,-0.4351,42
+duration_band,Loan duration,4. Over 36 months,-0.9117,30
+savings,Savings,1. Unknown / none,-0.2676,46
+savings,Savings,2. Below 100 DM,-0.1422,49
+savings,Savings,3. 100 to 500 DM,0.6759,68
+savings,Savings,"4. 500 to 1,000 DM",1.0351,76
+savings,Savings,"5. 1,000 DM+",0.6968,68
+purpose_group,Purpose,Car (new),0.7573,72
+purpose_group,Purpose,Car (used),-0.0935,50
+purpose_group,Purpose,Furniture / equipment,0.4109,63
+purpose_group,Purpose,Other small purposes,-0.1341,49
+purpose_group,Purpose,Others,-0.3547,43
+purpose_group,Purpose,Repairs,-0.6043,36
+purpose_group,Purpose,Retraining,-0.2306,46
+amount_band,Loan amount,"1. Under 1,500",0.0603,53
+amount_band,Loan amount,"2. 1,500 to 2,999",0.2593,57
+amount_band,Loan amount,"3. 3,000 to 5,999",0.0683,54
+amount_band,Loan amount,"4. 6,000+",-0.6697,41
+employment_duration,Employment duration,1. Unemployed,-0.3233,45
+employment_duration,Employment duration,2. Under 1 year,-0.4683,42
+employment_duration,Employment duration,3. 1 to 4 years,-0.03,52
+employment_duration,Employment duration,4. 4 to 7 years,0.3901,61
+employment_duration,Employment duration,5. 7+ years,0.2352,58
+other_installment_plans,Other instalment plans,Bank,-0.4834,47
+other_installment_plans,Other instalment plans,No other plans,0.1226,54
+other_installment_plans,Other instalment plans,Stores,-0.465,48
+other_debtors,Other debtors / guarantors,Co-applicant,-0.6052,35
+other_debtors,Other debtors / guarantors,Guarantor,0.5537,68
+other_debtors,Other debtors / guarantors,No other debtor,0.0023,52
+installment_rate,Instalment as % of income,1. Under 20%,-0.1551,46
+installment_rate,Instalment as % of income,2. 20 to 25%,0.0617,55
+installment_rate,Instalment as % of income,3. 25 to 35%,0.1542,59
+installment_rate,Instalment as % of income,4. 35% or more,0.2454,62

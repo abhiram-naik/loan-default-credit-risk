@@ -1,0 +1,21 @@
+checking_account,credit_history,loans,defaults,default_rate_pct
+1. No checking account,0. Delays in the past,13,10.0,76.92
+1. No checking account,1. Critical account / credits elsewhere,22,16.0,72.73
+1. No checking account,2. No credits or all repaid,160,82.0,51.25
+1. No checking account,3. Existing credits repaid so far,12,9.0,75.0
+1. No checking account,4. All credits at this bank repaid,67,18.0,26.87
+2. Below 0 DM,0. Delays in the past,18,12.0,66.67
+2. Below 0 DM,1. Critical account / credits elsewhere,15,9.0,60.0
+2. Below 0 DM,2. No credits or all repaid,146,57.0,39.04
+2. Below 0 DM,3. Existing credits repaid so far,35,9.0,25.71
+2. Below 0 DM,4. All credits at this bank repaid,55,18.0,32.73
+3. 0 to 200 DM,0. Delays in the past,2,1.0,50.0
+3. 0 to 200 DM,1. Critical account / credits elsewhere,3,1.0,33.33
+3. 0 to 200 DM,2. No credits or all repaid,37,7.0,18.92
+3. 0 to 200 DM,3. Existing credits repaid so far,3,1.0,33.33
+3. 0 to 200 DM,4. All credits at this bank repaid,18,4.0,22.22
+4. 200 DM+ or salary account,0. Delays in the past,7,2.0,28.57
+4. 200 DM+ or salary account,1. Critical account / credits elsewhere,9,2.0,22.22
+4. 200 DM+ or salary account,2. No credits or all repaid,187,23.0,12.3
+4. 200 DM+ or salary account,3. Existing credits repaid so far,38,9.0,23.68
+4. 200 DM+ or salary account,4. All credits at this bank repaid,153,10.0,6.54

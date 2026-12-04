@@ -1,0 +1,11 @@
+purpose,loans,defaults,default_rate_pct,loan_share_pct,default_share_pct,avg_amount,avg_duration_months
+Repairs,50,22.0,44.0,5.0,7.33,3180.4,21.1
+Business,12,5.0,41.67,1.2,1.67,8209.3,32.3
+Others,234,89.0,38.03,23.4,29.67,3062.9,18.5
+Domestic appliances,22,8.0,36.36,2.2,2.67,2728.1,19.1
+Retraining,97,34.0,35.05,9.7,11.33,4158.0,26.9
+Radio / television,12,4.0,33.33,1.2,1.33,1498.0,16.8
+Car (used),181,58.0,32.04,18.1,19.33,3067.0,19.3
+Furniture / equipment,280,62.0,22.14,28.0,20.67,2487.7,20.0
+Car (new),103,17.0,16.5,10.3,5.67,5370.2,26.1
+Vacation,9,1.0,11.11,0.9,0.33,1205.9,11.8

@@ -1,0 +1,5 @@
+duration_band,loans,defaults,default_rate_pct,loan_share_pct,default_share_pct,avg_amount,avg_duration_months
+1. Up to 12 months,359,76.0,21.17,35.9,25.33,1811.4,9.9
+2. 13 to 24 months,411,122.0,29.68,41.1,40.67,2923.7,20.4
+3. 25 to 36 months,143,57.0,39.86,14.3,19.0,5273.6,33.2
+4. Over 36 months,87,45.0,51.72,8.7,15.0,7645.8,48.7

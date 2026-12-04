@@ -1,0 +1,6 @@
+savings,loans,defaults,default_rate_pct,loan_share_pct,default_share_pct,avg_amount,avg_duration_months
+1. Unknown / none,603,217.0,35.99,60.3,72.33,3187.8,20.4
+2. Below 100 DM,103,34.0,33.01,10.3,11.33,3384.0,22.7
+3. 100 to 500 DM,63,11.0,17.46,6.3,3.67,2572.1,19.0
+"4. 500 to 1,000 DM",48,6.0,12.5,4.8,2.0,2573.4,18.3
+"5. 1,000 DM+",183,32.0,17.49,18.3,10.67,3906.4,22.7

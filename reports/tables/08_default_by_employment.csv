@@ -1,0 +1,6 @@
+employment_duration,loans,defaults,default_rate_pct,loan_share_pct,default_share_pct,avg_amount,avg_duration_months
+1. Unemployed,62,23.0,37.1,6.2,7.67,4216.8,20.7
+2. Under 1 year,172,70.0,40.7,17.2,23.33,2952.5,19.4
+3. 1 to 4 years,339,104.0,30.68,33.9,34.67,3125.3,20.4
+4. 4 to 7 years,174,39.0,22.41,17.4,13.0,3601.7,23.0
+5. 7+ years,253,64.0,25.3,25.3,21.33,3224.6,21.3

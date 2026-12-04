@@ -1,0 +1,13 @@
+metric,value
+train_loans,750.0
+test_loans,250.0
+test_default_rate_pct,30.0
+cv_roc_auc_mean,0.7855
+cv_roc_auc_std,0.0258
+cv_roc_auc_with_property_housing,0.7831
+test_roc_auc,0.7527
+test_gini,0.5054
+test_ks,0.4038
+test_brier_score,0.1767
+benchmark_gbm_test_roc_auc,0.7582
+benchmark_gbm_test_gini,0.5164

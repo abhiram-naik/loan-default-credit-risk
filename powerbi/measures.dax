@@ -1,0 +1,27 @@
+// DAX measures in LoanDefaultCreditRisk.pbix (generated from the dashboard's semantic model).
+
+// ---- table Loans
+Loan Count = COUNTROWS(Loans)   // format #,0
+Defaults = SUM(Loans[is_default])   // format #,0
+Default Rate = DIVIDE([Defaults], [Loan Count])   // format 0.0%
+Sample Default Rate = CALCULATE([Default Rate], REMOVEFILTERS(Loans))   // format 0.0%
+Avg Amount = AVERAGE(Loans[amount])   // format #,0
+Defaulted Amount Share = DIVIDE(CALCULATE(SUM(Loans[amount]), Loans[is_default] = 1), SUM(Loans[amount]))   // format 0.0%
+Avg Score = AVERAGE(Loans[score])   // format 0
+Loans Text = FORMAT([Loan Count], "#,0")
+Defaults Text = FORMAT([Defaults], "#,0")
+Default Rate Text = FORMAT([Default Rate], "0.0%")
+Account Gap Text = FORMAT(CALCULATE([Default Rate], Loans[checking_account] = "1. No checking account"), "0%") & " vs " & FORMAT(CALCULATE([Default Rate], Loans[checking_account] = "4. 200 DM+ or salary account"), "0%")
+Duration Gap Text = FORMAT(CALCULATE([Default Rate], Loans[duration_band] = "4. Over 36 months"), "0%") & " vs " & FORMAT(CALCULATE([Default Rate], Loans[duration_band] = "1. Up to 12 months"), "0%")
+Defaulted Amount Share Text = FORMAT([Defaulted Amount Share], "0.0%")
+
+// ---- table Cutoff
+Best Cutoff Real = VAR m = MIN(Cutoff[cost_per_100_population]) RETURN CALCULATE(MIN(Cutoff[cutoff]), FILTER(ALL(Cutoff), Cutoff[cost_per_100_population] = m))   // format 0
+Best Cutoff Sample = VAR m = MIN(Cutoff[cost_per_100_sample]) RETURN CALCULATE(MIN(Cutoff[cutoff]), FILTER(ALL(Cutoff), Cutoff[cost_per_100_sample] = m))   // format 0
+Best Cutoff Real Text = VAR c = [Best Cutoff Real] RETURN FORMAT(c, "0") & "  (approves " & FORMAT(CALCULATE(MAX(Cutoff[approval_rate_population_pct]), FILTER(ALL(Cutoff), Cutoff[cutoff] = c)), "0") & "%)"
+Best Cutoff Sample Text = VAR c = [Best Cutoff Sample] RETURN FORMAT(c, "0") & "  (approves " & FORMAT(CALCULATE(MAX(Cutoff[approval_rate_sample_pct]), FILTER(ALL(Cutoff), Cutoff[cutoff] = c)), "0") & "%)"
+
+// ---- table Metrics
+AUC Text = FORMAT(CALCULATE(MAX(Metrics[value]), Metrics[metric] = "test_roc_auc"), "0.000") & "  (Gini " & FORMAT(CALCULATE(MAX(Metrics[value]), Metrics[metric] = "test_gini"), "0.00") & ")"
+GBM Text = FORMAT(CALCULATE(MAX(Metrics[value]), Metrics[metric] = "benchmark_gbm_test_roc_auc"), "0.000")
+Top30 Capture Text = FORMAT(CALCULATE(MAX(Lift[cumulative_default_capture_pct]), Lift[risk_decile] = 3) / 100, "0%")

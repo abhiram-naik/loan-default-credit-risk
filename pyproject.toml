@@ -1,0 +1,9 @@
+[project]
+name = "loan-default-credit-risk"
+version = "1.0.0"
+description = "Loan default and credit risk analysis: Python + SQL (DuckDB) + WoE/IV + logistic-regression scorecard + Power BI on the UCI South German Credit data"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

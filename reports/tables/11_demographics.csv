@@ -1,0 +1,12 @@
+attribute,value,loans,defaults,default_rate_pct,loan_share_pct
+age_band,18-25,190,80.0,42.11,19.0
+age_band,26-35,397,118.0,29.72,39.7
+age_band,36-45,229,55.0,24.02,22.9
+age_band,46-60,139,37.0,26.62,13.9
+age_band,61+,45,10.0,22.22,4.5
+foreign_worker,No,963,296.0,30.74,96.3
+foreign_worker,Yes,37,4.0,10.81,3.7
+personal_status_sex,Female non-single or male single,310,109.0,35.16,31.0
+personal_status_sex,Female: single,92,25.0,27.17,9.2
+personal_status_sex,Male: divorced / separated,50,20.0,40.0,5.0
+personal_status_sex,Male: married / widowed,548,146.0,26.64,54.8

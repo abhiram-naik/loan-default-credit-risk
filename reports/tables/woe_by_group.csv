@@ -1,0 +1,79 @@
+factor,label,value,loans,defaults,repaid,default_rate_pct,woe,iv_contribution
+checking_account,Checking account,1. No checking account,274,135,139,49.27,-0.8144,0.2036
+checking_account,Checking account,2. Below 0 DM,269,105,164,39.03,-0.3993,0.0459
+checking_account,Checking account,3. 0 to 200 DM,63,14,49,22.22,0.3843,0.0086
+checking_account,Checking account,4. 200 DM+ or salary account,394,46,348,11.68,1.1707,0.4009
+credit_history,Credit history,0. Delays in the past,40,25,15,62.5,-1.3404,0.0834
+credit_history,Credit history,1. Critical account / credits elsewhere,49,28,21,57.14,-1.1244,0.0715
+credit_history,Credit history,2. No credits or all repaid,530,169,361,31.89,-0.0852,0.0039
+credit_history,Credit history,3. Existing credits repaid so far,88,28,60,31.82,-0.0898,0.0007
+credit_history,Credit history,4. All credits at this bank repaid,293,50,243,17.06,0.7306,0.1313
+duration_band,Loan duration,1. Up to 12 months,359,76,283,21.17,0.4664,0.0702
+duration_band,Loan duration,2. 13 to 24 months,411,122,289,29.68,0.0165,0.0001
+duration_band,Loan duration,3. 25 to 36 months,143,57,86,39.86,-0.4351,0.0292
+duration_band,Loan duration,4. Over 36 months,87,45,42,51.72,-0.9117,0.0822
+savings,Savings,1. Unknown / none,603,217,386,35.99,-0.2676,0.0452
+savings,Savings,2. Below 100 DM,103,34,69,33.01,-0.1422,0.0021
+savings,Savings,3. 100 to 500 DM,63,11,52,17.46,0.6759,0.0248
+savings,Savings,"4. 500 to 1,000 DM",48,6,42,12.5,1.0351,0.0404
+savings,Savings,"5. 1,000 DM+",183,32,151,17.49,0.6968,0.0754
+purpose_group,Purpose,Car (new),103,17,86,16.5,0.7573,0.0494
+purpose_group,Purpose,Car (used),181,58,123,32.04,-0.0935,0.0016
+purpose_group,Purpose,Furniture / equipment,280,62,218,22.14,0.4109,0.043
+purpose_group,Purpose,Other small purposes,55,18,37,32.73,-0.1341,0.001
+purpose_group,Purpose,Others,234,89,145,38.03,-0.3547,0.0312
+purpose_group,Purpose,Repairs,50,22,28,44.0,-0.6043,0.0203
+purpose_group,Purpose,Retraining,97,34,63,35.05,-0.2306,0.0054
+amount_band,Loan amount,"1. Under 1,500",306,88,218,28.76,0.0603,0.0011
+amount_band,Loan amount,"2. 1,500 to 2,999",314,78,236,24.84,0.2593,0.02
+amount_band,Loan amount,"3. 3,000 to 5,999",231,66,165,28.57,0.0683,0.0011
+amount_band,Loan amount,"4. 6,000+",149,68,81,45.64,-0.6697,0.0742
+property,Property,1. Unknown / none,282,60,222,21.28,0.4588,0.0535
+property,Property,2. Car or other,232,71,161,30.6,-0.0287,0.0002
+property,Property,3. Savings agreement / life insurance,332,102,230,30.72,-0.0331,0.0004
+property,Property,4. Real estate,154,67,87,43.51,-0.584,0.0577
+employment_duration,Employment duration,1. Unemployed,62,23,39,37.1,-0.3233,0.0069
+employment_duration,Employment duration,2. Under 1 year,172,70,102,40.7,-0.4683,0.0408
+employment_duration,Employment duration,3. 1 to 4 years,339,104,235,30.68,-0.03,0.0003
+employment_duration,Employment duration,4. 4 to 7 years,174,39,135,22.41,0.3901,0.0243
+employment_duration,Employment duration,5. 7+ years,253,64,189,25.3,0.2352,0.0133
+housing,Housing,For free,179,70,109,39.11,-0.4041,0.0314
+housing,Housing,Own,107,44,63,41.12,-0.4889,0.0279
+housing,Housing,Rent,714,186,528,26.05,0.1972,0.0266
+other_installment_plans,Other instalment plans,Bank,139,57,82,41.01,-0.4834,0.0353
+other_installment_plans,Other instalment plans,No other plans,814,224,590,27.52,0.1226,0.0119
+other_installment_plans,Other instalment plans,Stores,47,19,28,40.43,-0.465,0.0112
+age_band,Age band,18-25,190,80,110,42.11,-0.5258,0.0572
+age_band,Age band,26-35,397,118,279,29.72,0.0155,0.0001
+age_band,Age band,36-45,229,55,174,24.02,0.303,0.0197
+age_band,Age band,46-60,139,37,102,26.62,0.163,0.0036
+age_band,Age band,61+,45,10,35,22.22,0.3756,0.0059
+personal_status_sex,Personal status / sex,Female non-single or male single,310,109,201,35.16,-0.2336,0.0177
+personal_status_sex,Personal status / sex,Female: single,92,25,67,27.17,0.1299,0.0015
+personal_status_sex,Personal status / sex,Male: divorced / separated,50,20,30,40.0,-0.4462,0.0109
+personal_status_sex,Personal status / sex,Male: married / widowed,548,146,402,26.64,0.1672,0.0148
+other_debtors,Other debtors / guarantors,Co-applicant,41,18,23,43.9,-0.6052,0.0169
+other_debtors,Other debtors / guarantors,Guarantor,52,10,42,19.23,0.5537,0.0143
+other_debtors,Other debtors / guarantors,No other debtor,907,272,635,29.99,0.0023,0.0
+installment_rate,Instalment as % of income,1. Under 20%,476,159,317,33.4,-0.1551,0.0118
+installment_rate,Instalment as % of income,2. 20 to 25%,157,45,112,28.66,0.0617,0.0006
+installment_rate,Instalment as % of income,3. 25 to 35%,231,62,169,26.84,0.1542,0.0053
+installment_rate,Instalment as % of income,4. 35% or more,136,34,102,25.0,0.2454,0.0078
+foreign_worker,Foreign worker,No,963,296,667,30.74,-0.0339,0.0011
+foreign_worker,Foreign worker,Yes,37,4,33,10.81,1.1621,0.0382
+number_credits,Credits at this bank,1. One,633,200,433,31.6,-0.0724,0.0034
+number_credits,Credits at this bank,2. Two or three,333,92,241,27.63,0.1162,0.0044
+number_credits,Credits at this bank,3. Four or five,28,6,22,21.43,0.3982,0.0042
+number_credits,Credits at this bank,4. Six or more,6,2,4,33.33,-0.2557,0.0005
+telephone,Telephone,No,596,187,409,31.38,-0.0642,0.0025
+telephone,Telephone,Yes,404,113,291,27.97,0.0978,0.0038
+job,Job,1. Unemployed / unskilled non-resident,22,7,15,31.82,-0.1176,0.0003
+job,Job,2. Unskilled resident,200,56,144,28.0,0.0955,0.0018
+job,Job,3. Skilled employee / official,630,186,444,29.52,0.025,0.0004
+job,Job,4. Manager / self-employed / highly qualified,148,51,97,34.46,-0.2052,0.0065
+present_residence,Years at current address,1. Under 1 year,130,36,94,27.69,0.1078,0.0015
+present_residence,Years at current address,2. 1 to 4 years,308,97,211,31.49,-0.0691,0.0015
+present_residence,Years at current address,3. 4 to 7 years,149,43,106,28.86,0.0519,0.0004
+present_residence,Years at current address,4. 7+ years,413,124,289,30.02,0.0003,0.0
+people_liable,People financially dependent,0 to 2,845,254,591,30.06,-0.002,0.0
+people_liable,People financially dependent,3 or more,155,46,109,29.68,0.0111,0.0

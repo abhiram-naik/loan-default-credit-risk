@@ -1,0 +1,21 @@
+factor,label,groups,chi2,dof,p_value,significant_at_1pct,cramers_v,information_value,iv_strength,lowest_default_rate_pct,highest_default_rate_pct
+checking_account,Checking account,4,123.72,3,1.22e-26,True,0.352,0.6591,Very strong,11.68,49.27
+credit_history,Credit history,5,61.69,4,1.28e-12,True,0.248,0.2908,Medium,17.06,62.5
+savings,Savings,5,36.1,4,2.76e-07,True,0.19,0.1879,Medium,12.5,35.99
+duration_band,Loan duration,4,39.52,3,1.35e-08,True,0.199,0.1817,Medium,21.17,51.72
+purpose_group,Purpose,7,30.76,6,2.82e-05,True,0.175,0.152,Medium,16.5,44.0
+property,Property,4,23.72,3,2.86e-05,True,0.154,0.1118,Medium,21.28,43.51
+amount_band,Loan amount,4,21.78,3,7.25e-05,True,0.148,0.0963,Weak,24.84,45.64
+age_band,Age band,5,19.23,4,0.000709,True,0.139,0.0865,Weak,22.22,42.11
+housing,Housing,3,18.67,2,8.81e-05,True,0.137,0.0859,Weak,26.05,41.12
+employment_duration,Employment duration,5,18.37,4,0.00105,True,0.136,0.0857,Weak,22.41,40.7
+other_installment_plans,Other instalment plans,3,12.84,2,0.00163,True,0.113,0.0584,Weak,27.52,41.01
+personal_status_sex,Personal status / sex,4,9.61,3,0.0222,False,0.098,0.0448,Weak,26.64,40.0
+foreign_worker,Foreign worker,2,6.74,1,0.00944,True,0.082,0.0393,Weak,10.81,30.74
+other_debtors,Other debtors / guarantors,3,6.65,2,0.0361,False,0.082,0.0311,Weak,19.23,43.9
+installment_rate,Instalment as % of income,4,5.48,3,0.14,False,0.074,0.0255,Weak,25.0,33.4
+number_credits,Credits at this bank,4,2.67,3,0.445,False,0.052,0.0124,Not useful,21.43,33.33
+job,Job,4,1.89,3,0.597,False,0.043,0.009,Not useful,28.0,34.46
+telephone,Telephone,2,1.33,1,0.249,False,0.036,0.0063,Not useful,27.97,31.38
+present_residence,Years at current address,4,0.75,3,0.862,False,0.027,0.0034,Not useful,27.69,31.49
+people_liable,People financially dependent,2,0.01,1,0.924,False,0.003,0.0,Not useful,29.68,30.06

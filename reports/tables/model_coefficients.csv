@@ -1,0 +1,11 @@
+feature,label,coefficient,points_range
+checking_account,Checking account,-0.8168,47
+credit_history,Credit history,-0.7112,42
+purpose_group,Purpose,-0.9141,36
+duration_band,Loan duration,-0.8371,34
+other_debtors,Other debtors / guarantors,-0.9862,33
+savings,Savings,-0.7898,30
+employment_duration,Employment duration,-0.7549,19
+amount_band,Loan amount,-0.5938,16
+installment_rate,Instalment as % of income,-1.3825,16
+other_installment_plans,Other instalment plans,-0.3631,7

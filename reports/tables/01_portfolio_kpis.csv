@@ -1,0 +1,2 @@
+loans,defaults,default_rate_pct,total_amount,avg_amount,median_amount,avg_duration_months,defaulted_amount,defaulted_amount_share_pct,avg_amount_defaults,avg_amount_repaid,median_duration_defaults,median_duration_repaid
+1000,300.0,30.0,3271248.0,3271.2,2319.5,20.9,1181438.0,36.12,3938.1,2985.4,24.0,18.0

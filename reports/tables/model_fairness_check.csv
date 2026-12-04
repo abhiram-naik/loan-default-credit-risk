@@ -1,0 +1,12 @@
+cutoff,attribute,value,loans,actual_default_rate_pct,mean_pd_pct,approval_rate_pct,good_borrowers_rejected_pct,defaults_approved_pct
+495,age_band,18-25,190,42.11,33.22,81.05,10.91,70.0
+495,age_band,26-35,397,29.72,30.85,82.62,8.6,61.86
+495,age_band,36-45,229,24.02,27.2,86.46,6.32,63.64
+495,age_band,46-60,139,26.62,26.81,84.89,3.92,54.05
+495,age_band,61+,45,22.22,25.37,88.89,8.57,80.0
+495,personal_status_sex,Female non-single or male single,310,35.16,30.54,82.58,6.97,63.3
+495,personal_status_sex,Female: single,92,27.17,26.96,95.65,5.97,100.0
+495,personal_status_sex,Male: divorced / separated,50,40.0,33.33,82.0,10.0,70.0
+495,personal_status_sex,Male: married / widowed,548,26.64,29.28,82.66,8.21,57.53
+495,foreign_worker,No,963,30.74,29.76,83.49,7.8,63.85
+495,foreign_worker,Yes,37,10.81,27.16,91.89,6.06,75.0

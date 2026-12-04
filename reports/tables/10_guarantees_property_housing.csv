@@ -1,0 +1,18 @@
+factor,value,loans,defaults,default_rate_pct,loan_share_pct
+housing,For free,179,70.0,39.11,17.9
+housing,Own,107,44.0,41.12,10.7
+housing,Rent,714,186.0,26.05,71.4
+installment_rate,1. Under 20%,476,159.0,33.4,47.6
+installment_rate,2. 20 to 25%,157,45.0,28.66,15.7
+installment_rate,3. 25 to 35%,231,62.0,26.84,23.1
+installment_rate,4. 35% or more,136,34.0,25.0,13.6
+other_debtors,Co-applicant,41,18.0,43.9,4.1
+other_debtors,Guarantor,52,10.0,19.23,5.2
+other_debtors,No other debtor,907,272.0,29.99,90.7
+other_installment_plans,Bank,139,57.0,41.01,13.9
+other_installment_plans,No other plans,814,224.0,27.52,81.4
+other_installment_plans,Stores,47,19.0,40.43,4.7
+property,1. Unknown / none,282,60.0,21.28,28.2
+property,2. Car or other,232,71.0,30.6,23.2
+property,3. Savings agreement / life insurance,332,102.0,30.72,33.2
+property,4. Real estate,154,67.0,43.51,15.4
